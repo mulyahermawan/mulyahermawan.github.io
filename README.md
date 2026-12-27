@@ -46,8 +46,8 @@ npm run dev
 # atau cukup buka index.html di browser
 ```
 
-```markdown
+
 ![GitHub Pages](https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-222222?logo=github)
 ![License](https://img.shields.io/badge/License-MIT-green)
-```
+
 
