@@ -25,7 +25,7 @@ melalui GitHub Pages.
 
 | Proyek | Deskripsi | Teknologi |
 |--------|-----------|-----------|
-| ToDo List |  | Vanilla |
+| ToDo List | Aplikasi todo list sederhana yang dibangun dengan HTML, CSS, dan Vanilla JavaScript — tanpa framework, tanpa dependency build. Cocok untuk latihan DOM manipulation dan sebagai starter project. | Vanilla |
 | [Nama Proyek ...] | [Deskripsi singkat] | [Tech] |
 | [Nama Proyek ...] | [Deskripsi singkat] | [Tech] |
 
